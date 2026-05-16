@@ -1,0 +1,106 @@
+{% extends 'core/base.html' %}
+
+{% block title %}{{ user_data.name }}'s Profile{% endblock %}
+
+{% block content %}
+<div class="animate-fade-in" style="max-width: 900px; margin: 0 auto;">
+    
+    <div class="card glass-panel" style="display: flex; align-items: center; gap: 2rem; margin-bottom: 2rem;">
+        <div style="width: 100px; height: 100px; border-radius: 50%; background: linear-gradient(135deg, var(--accent-color), #a78bfa); display: flex; align-items: center; justify-content: center; font-size: 3rem; font-weight: bold; color: white; flex-shrink: 0;">
+            {{ user_data.name|make_list|first|upper }}
+        </div>
+        <div style="flex-grow: 1;">
+            <h1 style="margin-bottom: 0.5rem;">{{ user_data.name }}</h1>
+            <p style="color: var(--text-secondary);"><i class="fa-solid fa-envelope"></i> {{ user_data.email }}</p>
+        </div>
+        <div style="text-align: right; display: flex; gap: 2rem;">
+            <div>
+                <p style="font-size: 0.875rem; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 1px;">Streak</p>
+                <h2 style="color: var(--warning);"><i class="fa-solid fa-fire"></i> {{ user_data.streak|default:0 }}</h2>
+            </div>
+            <div>
+                <p style="font-size: 0.875rem; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 1px;">Score</p>
+                <h2 style="color: var(--success);"><i class="fa-solid fa-star"></i> {{ user_data.score|default:0 }}</h2>
+            </div>
+        </div>
+    </div>
+
+    <!-- Analytics Banner -->
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 2rem;">
+        <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.05); border-radius: 12px; padding: 1.5rem; text-align: center;">
+            <div style="font-size: 2rem; color: #38bdf8; margin-bottom: 0.5rem;"><i class="fa-solid fa-right-to-bracket"></i></div>
+            <h3 style="font-size: 1.5rem; margin-bottom: 0.25rem;">{{ user_data.login_count|default:1 }}</h3>
+            <p style="color: var(--text-secondary); font-size: 0.875rem; text-transform: uppercase;">Total Logins</p>
+        </div>
+        <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.05); border-radius: 12px; padding: 1.5rem; text-align: center;">
+            <div style="font-size: 2rem; color: #e879f9; margin-bottom: 0.5rem;"><i class="fa-solid fa-code"></i></div>
+            <h3 style="font-size: 1.5rem; margin-bottom: 0.25rem;">{{ user_data.practice_count|default:0 }}</h3>
+            <p style="color: var(--text-secondary); font-size: 0.875rem; text-transform: uppercase;">Practice Submissions</p>
+        </div>
+        <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.05); border-radius: 12px; padding: 1.5rem; text-align: center;">
+            <div style="font-size: 2rem; color: #4ade80; margin-bottom: 0.5rem;"><i class="fa-solid fa-clock"></i></div>
+            <h3 style="font-size: 1.5rem; margin-bottom: 0.25rem;">{{ user_data.time_spent|default:0 }}</h3>
+            <p style="color: var(--text-secondary); font-size: 0.875rem; text-transform: uppercase;">Minutes Spent</p>
+        </div>
+    </div>
+
+    <div class="grid-2">
+        <div class="card glass-panel">
+            <h3 style="margin-bottom: 1.5rem; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">
+                <i class="fa-solid fa-code-commit"></i> Recent Submissions
+            </h3>
+            {% if submissions %}
+                <ul style="list-style: none;">
+                {% for sub in submissions|slice:":5" %}
+                    <li style="padding: 1rem 0; border-bottom: 1px solid rgba(255,255,255,0.05); display: flex; justify-content: space-between; align-items: center;">
+                        <div>
+                            <strong style="color: var(--accent-color);">{{ sub.question_title|default:"Practice Run" }}</strong>
+                            <span style="font-size: 0.875rem; color: var(--text-secondary); display: block; margin-top: 0.25rem;">
+                                {{ sub.language }} • {{ sub.timestamp }}
+                            </span>
+                        </div>
+                        {% if sub.status == 'Passed' %}
+                            <span style="background: rgba(16, 185, 129, 0.2); color: var(--success); padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.875rem; font-weight: 600;">Passed</span>
+                        {% else %}
+                            <span style="background: rgba(239, 68, 68, 0.2); color: var(--danger); padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.875rem; font-weight: 600;">{{ sub.status }}</span>
+                        {% endif %}
+                    </li>
+                {% endfor %}
+                </ul>
+            {% else %}
+                <p style="color: var(--text-secondary); text-align: center; padding: 2rem 0;">No coding submissions yet.</p>
+            {% endif %}
+        </div>
+
+        <div class="card glass-panel">
+            <h3 style="margin-bottom: 1.5rem; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">
+                <i class="fa-solid fa-clipboard-list"></i> Assessments
+            </h3>
+            {% if assessments %}
+                <ul style="list-style: none;">
+                {% for ass in assessments|slice:":5" %}
+                    <li style="padding: 1rem 0; border-bottom: 1px solid rgba(255,255,255,0.05); display: flex; justify-content: space-between; align-items: center;">
+                        <div>
+                            <strong style="color: var(--accent-color);">{{ ass.language }} ({{ ass.difficulty }})</strong>
+                            <span style="font-size: 0.875rem; color: var(--text-secondary); display: block; margin-top: 0.25rem;">
+                                {{ ass.timestamp }}
+                            </span>
+                        </div>
+                        <div style="text-align: right;">
+                            <strong style="display: block; font-size: 1.1rem;">{{ ass.score }}%</strong>
+                            {% if ass.passed %}
+                                <span style="color: var(--success); font-size: 0.875rem; font-weight: 600;">Pass</span>
+                            {% else %}
+                                <span style="color: var(--danger); font-size: 0.875rem; font-weight: 600;">Fail</span>
+                            {% endif %}
+                        </div>
+                    </li>
+                {% endfor %}
+                </ul>
+            {% else %}
+                <p style="color: var(--text-secondary); text-align: center; padding: 2rem 0;">No assessments taken yet.</p>
+            {% endif %}
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,38 @@
+{% extends 'core/base.html' %}
+
+{% block title %}Assessment Result{% endblock %}
+
+{% block content %}
+<div class="animate-fade-in" style="max-width: 600px; margin: 0 auto; padding-top: 2rem;">
+    
+    <div class="card glass-panel" style="text-align: center; padding: 3rem;">
+        
+        {% if result.passed %}
+            <div style="font-size: 5rem; color: var(--success); margin-bottom: 1rem;">
+                <i class="fa-solid fa-trophy"></i>
+            </div>
+            <h1 style="color: var(--success); margin-bottom: 1rem;">Assessment Passed!</h1>
+            <p style="color: var(--text-secondary); font-size: 1.1rem; margin-bottom: 2rem;">
+                Congratulations! You scored {{ result.score }}% ({{ result.correct }} out of {{ result.total }} correct). You have demonstrated solid knowledge in this topic.
+            </p>
+        {% else %}
+            <div style="font-size: 5rem; color: var(--danger); margin-bottom: 1rem;">
+                <i class="fa-regular fa-face-frown-open"></i>
+            </div>
+            <h1 style="color: var(--danger); margin-bottom: 1rem;">Assessment Failed</h1>
+            <p style="color: var(--text-secondary); font-size: 1.1rem; margin-bottom: 2rem;">
+                You scored {{ result.score }}% ({{ result.correct }} out of {{ result.total }} correct). You need at least 60% to pass. Don't worry, keep practicing and try again!
+            </p>
+        {% endif %}
+        
+        <div style="display: flex; gap: 1rem; justify-content: center;">
+            <a href="{% url 'assessment_setup' %}" class="btn btn-primary">
+                <i class="fa-solid fa-rotate-right"></i> Try Another
+            </a>
+            <a href="{% url 'profile' %}" class="btn btn-outline">
+                <i class="fa-solid fa-user"></i> View Profile
+            </a>
+        </div>
+    </div>
+</div>
+{% endblock %}

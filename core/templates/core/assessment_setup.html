@@ -1,0 +1,44 @@
+{% extends 'core/base.html' %}
+
+{% block title %}Assessment Setup{% endblock %}
+
+{% block content %}
+<div class="animate-fade-in" style="max-width: 600px; margin: 0 auto; padding-top: 2rem;">
+    
+    <div class="card glass-panel" style="text-align: center;">
+        <div style="font-size: 3rem; color: var(--accent-color); margin-bottom: 1rem;">
+            <i class="fa-solid fa-clipboard-check"></i>
+        </div>
+        <h2 style="margin-bottom: 1rem;">Take an Assessment</h2>
+        <p style="color: var(--text-secondary); margin-bottom: 2rem;">
+            Choose a language and difficulty level. Our system will generate a unique multiple-choice test for you in real-time. Pass score is 60%.
+        </p>
+        
+        <form method="POST" style="text-align: left;">
+            {% csrf_token %}
+            <div class="form-group">
+                <label class="form-label">Select Language</label>
+                <select name="language" class="form-control" required>
+                    <option value="Python">Python</option>
+                    <option value="JavaScript">JavaScript</option>
+                    <option value="Java">Java</option>
+                    <option value="C++">C++</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label class="form-label">Select Difficulty</label>
+                <select name="difficulty" class="form-control" required>
+                    <option value="Easy">Easy</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Hard">Hard</option>
+                </select>
+            </div>
+            
+            <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.1rem; padding: 1rem;">
+                <i class="fa-solid fa-wand-magic-sparkles"></i> Generate & Start Quiz
+            </button>
+        </form>
+    </div>
+</div>
+{% endblock %}

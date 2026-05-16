@@ -1,0 +1,22 @@
+{
+    "easy": [
+        {"topic": "Sum of Two Numbers", "si": "3\n5", "so": "8", "hi": "10\n-2", "ho": "8"},
+        {"topic": "Positive or Negative", "si": "-5", "so": "Negative", "hi": "10", "ho": "Positive"},
+        {"topic": "Even or Odd", "si": "4", "so": "Even", "hi": "7", "ho": "Odd"},
+        {"topic": "Square of a Number", "si": "5", "so": "25", "hi": "9", "ho": "81"},
+        {"topic": "Max of Two Numbers", "si": "10\n20", "so": "20", "hi": "5\n2", "ho": "5"}
+    ],
+    "medium": [
+        {"topic": "Factorial", "si": "5", "so": "120", "hi": "6", "ho": "720"},
+        {"topic": "Palindrome Check", "si": "racecar", "so": "True", "hi": "hello", "ho": "False"},
+        {"topic": "Fibonacci Sequence", "si": "5", "so": "0\n1\n1\n2\n3", "hi": "7", "ho": "0\n1\n1\n2\n3\n5\n8"},
+        {"topic": "Reverse String", "si": "hello", "so": "olleh", "hi": "world", "ho": "dlrow"},
+        {"topic": "Count Vowels", "si": "hello", "so": "2", "hi": "programming", "ho": "3"}
+    ],
+    "hard": [
+        {"topic": "Two Sum", "si": "2\n7\n11\n15\n9", "so": "0 1", "hi": "3\n2\n4\n6", "ho": "1 2"},
+        {"topic": "Valid Parentheses", "si": "()", "so": "True", "hi": "(]", "ho": "False"},
+        {"topic": "Merge Sorted Arrays", "si": "1\n3\n5\n2\n4\n6", "so": "1\n2\n3\n4\n5\n6", "hi": "1\n2\n3\n4", "ho": "1\n2\n3\n4"},
+        {"topic": "Longest Substring Without Repeating", "si": "abcabcbb", "so": "3", "hi": "bbbbb", "ho": "1"}
+    ]
+}

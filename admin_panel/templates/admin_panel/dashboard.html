@@ -1,0 +1,111 @@
+{% extends 'core/base.html' %}
+
+{% block title %}Question Generator{% endblock %}
+
+{% block content %}
+<div class="animate-fade-in" style="max-width: 1000px; margin: 0 auto;">
+    
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+        <h1><i class="fa-solid fa-gear text-gradient"></i> Question Generator</h1>
+        <div style="display: flex; gap: 1rem; align-items: center; margin-bottom: 2rem;">
+            <div style="background: rgba(255,255,255,0.05); padding: 0.5rem 1rem; border-radius: 8px;">
+                <i class="fa-solid fa-database text-gradient"></i> <strong>{{ total_questions }}</strong> Questions
+            </div>
+        </div>
+    </div>
+
+    <div class="card glass-panel" style="margin-bottom: 2rem;">
+        <h3 style="margin-bottom: 1rem;"><i class="fa-solid fa-wand-magic-sparkles text-gradient"></i> Auto-Generate Question</h3>
+        <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">Enter a topic, and the system will automatically generate a complete question, determine difficulty, and create sample & hidden test cases.</p>
+        
+        <div style="display: flex; gap: 1rem;">
+            <input type="text" id="topicInput" class="form-control" placeholder="e.g., Two Sum, Binary Search, Graph Traversal" style="flex-grow: 1;">
+            <button id="generateBtn" class="btn btn-primary" onclick="generateQuestion()">
+                <i class="fa-solid fa-bolt"></i> Auto-Generate
+            </button>
+        </div>
+        <div id="aiStatus" style="margin-top: 1rem; color: var(--success); display: none;">
+            <i class="fa-solid fa-circle-notch fa-spin"></i> Generating content...
+        </div>
+    </div>
+
+    <div class="card glass-panel">
+        <h3 style="margin-bottom: 1.5rem; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">
+            <i class="fa-solid fa-list-check"></i> Existing Questions Library
+        </h3>
+        
+        {% if questions %}
+            <div style="overflow-x: auto;">
+                <table style="width: 100%; border-collapse: collapse; text-align: left;">
+                    <thead>
+                        <tr style="border-bottom: 1px solid var(--border-color); color: var(--text-secondary);">
+                            <th style="padding: 1rem 0.5rem;">Title</th>
+                            <th style="padding: 1rem 0.5rem;">Difficulty</th>
+                            <th style="padding: 1rem 0.5rem;">Created</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for q in questions %}
+                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                            <td style="padding: 1rem 0.5rem; font-weight: 500;">{{ q.title }}</td>
+                            <td style="padding: 1rem 0.5rem;">
+                                {% if q.difficulty == 'Easy' %}
+                                    <span style="color: var(--success);"><i class="fa-solid fa-leaf"></i> Easy</span>
+                                {% elif q.difficulty == 'Medium' %}
+                                    <span style="color: var(--warning);"><i class="fa-solid fa-fire"></i> Medium</span>
+                                {% else %}
+                                    <span style="color: var(--danger);"><i class="fa-solid fa-skull"></i> Hard</span>
+                                {% endif %}
+                            </td>
+                            <td style="padding: 1rem 0.5rem; color: var(--text-secondary); font-size: 0.875rem;">{{ q.created_at|default:"N/A" }}</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        {% else %}
+            <p style="color: var(--text-secondary); text-align: center; padding: 2rem 0;">No questions available. Generate one above!</p>
+        {% endif %}
+    </div>
+</div>
+
+<script>
+function generateQuestion() {
+    const topic = document.getElementById('topicInput').value;
+    if (!topic) {
+        alert("Please enter a topic");
+        return;
+    }
+    
+    const btn = document.getElementById('generateBtn');
+    const status = document.getElementById('aiStatus');
+    
+    btn.disabled = true;
+    status.style.display = 'block';
+    
+    fetch('{% url "generate_question_api" %}', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json',
+            'X-CSRFToken': '{{ csrf_token }}'
+        },
+        body: JSON.stringify({topic: topic})
+    })
+    .then(response => response.json())
+    .then(data => {
+        if (data.success) {
+            window.location.reload();
+        } else {
+            alert("Error generating question: " + data.error);
+            btn.disabled = false;
+            status.style.display = 'none';
+        }
+    })
+    .catch(error => {
+        alert("Network Error");
+        btn.disabled = false;
+        status.style.display = 'none';
+    });
+}
+</script>
+{% endblock %}

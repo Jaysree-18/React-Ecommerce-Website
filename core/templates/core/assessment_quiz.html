@@ -1,0 +1,67 @@
+{% extends 'core/base.html' %}
+
+{% block title %}Quiz - {{ quiz.language }} ({{ quiz.difficulty }}){% endblock %}
+
+{% block content %}
+<div class="animate-fade-in" style="max-width: 800px; margin: 0 auto;">
+    
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1rem;">
+        <h2><i class="fa-solid fa-code text-gradient"></i> {{ quiz.language }} Assessment</h2>
+        <span style="background: rgba(255,255,255,0.1); padding: 0.5rem 1rem; border-radius: 20px; font-weight: 600;">
+            Difficulty: {{ quiz.difficulty }}
+        </span>
+    </div>
+
+    <form method="POST">
+        {% csrf_token %}
+        
+        {% for q in quiz.questions %}
+        <div class="card glass-panel question-card" id="question_{{ forloop.counter0 }}" style="margin-bottom: 1.5rem; {% if not forloop.first %}display: none;{% endif %}">
+            <h4 style="margin-bottom: 1rem; line-height: 1.5;">{{ q.question }}</h4>
+            <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+                {% for opt in q.options %}
+                <label style="display: flex; align-items: center; gap: 0.75rem; background: rgba(0,0,0,0.2); padding: 1rem; border-radius: 8px; cursor: pointer; transition: background 0.2s;">
+                    <input type="radio" name="q_{{ forloop.parentloop.counter0 }}" value="{{ opt }}" required style="width: 1.2rem; height: 1.2rem; accent-color: var(--accent-color);">
+                    <span style="font-size: 1.05rem;">{{ opt }}</span>
+                </label>
+                {% endfor %}
+            </div>
+            <div style="text-align: right; margin-top: 1.5rem;">
+                {% if not forloop.last %}
+                <button type="button" class="btn btn-primary" onclick="nextQuestion({{ forloop.counter0 }})" style="padding: 0.7rem 2rem; font-size: 1.1rem;">
+                    Next <i class="fa-solid fa-arrow-right"></i>
+                </button>
+                {% else %}
+                <button type="submit" class="btn btn-success btn-lg" style="font-size: 1.2rem; padding: 1rem 3rem;">
+                    <i class="fa-solid fa-paper-plane"></i> Submit Assessment
+                </button>
+                {% endif %}
+            </div>
+        </div>
+        {% endfor %}
+
+    </form>
+</div>
+
+<script>
+function nextQuestion(currentIndex) {
+    const radios = document.getElementsByName('q_' + currentIndex);
+    let selected = false;
+    for(let i = 0; i < radios.length; i++) {
+        if(radios[i].checked) {
+            selected = true;
+            break;
+        }
+    }
+    
+    if(!selected) {
+        alert("Please select an answer before proceeding.");
+        return;
+    }
+    
+    document.getElementById('question_' + currentIndex).style.display = 'none';
+    document.getElementById('question_' + (currentIndex + 1)).style.display = 'block';
+}
+</script>
+</div>
+{% endblock %}

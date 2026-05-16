@@ -1,0 +1,49 @@
+[
+    {
+        "name": "Jaysree",
+        "email": "Shree@gmail.com",
+        "password": "pbkdf2_sha256$1200000$KAgtoAOgmtIj4hHNwfMmTV$26OqfGgcTAh3ZtRegaShgCqagGVCodWXouXuntU1nEw=",
+        "score": 0,
+        "is_admin": false,
+        "_id": "69ec4fa8ea13174405b8efff",
+        "last_login": "2026-04-30",
+        "streak": 1,
+        "login_count": 4
+    },
+    {
+        "name": "Test User",
+        "email": "test@test.com",
+        "password": "pbkdf2_sha256$1200000$dgUzcG4lOioOdF6nrPDvWy$jjc0Kasx+mAze/Tu1Bgx9xUacO2RnGZl7w1/0tj4uzA=",
+        "score": 0,
+        "is_admin": false,
+        "_id": "69f2ee0b2a7556859cc1dd19",
+        "last_login": "2026-04-30",
+        "streak": 0,
+        "login_count": 1,
+        "time_spent": 68
+    },
+    {
+        "name": "Jaysree",
+        "email": "jaysree18@gmail.com",
+        "password": "pbkdf2_sha256$1200000$X2KIfjH1PqWANErBRP0C27$+5HSEkcqRCNx5unc7jFx/cbdyPlIQEjzQX82r0omMDM=",
+        "score": 0,
+        "is_admin": false,
+        "_id": "69f2fc5d447ee07a3c93c525",
+        "last_login": "2026-04-30",
+        "streak": 0,
+        "login_count": 1
+    },
+    {
+        "name": "Jaysree Mahato",
+        "email": "jaysreemahato99@gmail.com",
+        "password": "pbkdf2_sha256$1200000$3R6RSKvIxo33ixB8xtewW1$yGIxvTkKwFQw4nVnh1wPhROzQ16LsxYRC9rHGhKr8TQ=",
+        "score": 0,
+        "is_admin": false,
+        "_id": "69f4ab92193d2afbd94b4525",
+        "last_login": "2026-05-01",
+        "streak": 1,
+        "login_count": 1,
+        "last_practice": "2026-05-01",
+        "practice_count": 5
+    }
+]

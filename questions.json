@@ -1,0 +1,842 @@
+[
+    {
+        "title": "python Anagram Detector",
+        "description": "Write a python program that implements Anagram Detector. The solution should be optimized for Easy level developers.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-25 16:30:34",
+        "_id": "69ec9ed269ee55811abae149"
+    },
+    {
+        "title": "python Factorial Calculator",
+        "description": "Write a python program that implements Factorial Calculator. The solution should be optimized for Easy level developers.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-25 16:30:59",
+        "_id": "69ec9eeb69ee55811abae14c"
+    },
+    {
+        "title": "python Palindrome Checker",
+        "description": "Write a python program that implements Palindrome Checker. The solution should be optimized for Easy level developers.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-25 16:31:29",
+        "_id": "69ec9f0969ee55811abae14f"
+    },
+    {
+        "title": "python Fibonacci Sequence",
+        "description": "Write a python program that implements Fibonacci Sequence. The solution should be optimized for Hard level developers.",
+        "difficulty": "Hard",
+        "language": "python",
+        "created_at": "2026-04-25 16:33:58",
+        "_id": "69ec9f9e69ee55811abae152"
+    },
+    {
+        "title": "python Fibonacci Sequence",
+        "description": "Write a python program that implements Fibonacci Sequence. The solution should be optimized for Easy level developers.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-25 16:41:14",
+        "_id": "69eca152763370d09496d86f"
+    },
+    {
+        "title": "python - Even or Odd",
+        "description": "Write a python program that implements Even or Odd. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-25 16:46:31",
+        "_id": "69eca28f0e89ea723f4e6e02"
+    },
+    {
+        "title": "python - Prime Number Finder",
+        "description": "Write a python program that implements Prime Number Finder. Implement an optimized algorithm to solve this intermediate problem.",
+        "difficulty": "Medium",
+        "language": "python",
+        "created_at": "2026-04-25 16:46:44",
+        "_id": "69eca29c0e89ea723f4e6e05"
+    },
+    {
+        "title": "python - Dijkstra's Shortest Path",
+        "description": "Write a python program that implements Dijkstra's Shortest Path. Design a highly optimized, complex algorithm for this advanced problem.",
+        "difficulty": "Hard",
+        "language": "python",
+        "created_at": "2026-04-25 16:46:48",
+        "_id": "69eca2a00e89ea723f4e6e08"
+    },
+    {
+        "title": "python - Basic Calculator",
+        "description": "Write a python program that implements Basic Calculator. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-25 16:46:55",
+        "_id": "69eca2a70e89ea723f4e6e0b"
+    },
+    {
+        "title": "python - Two Sum Problem",
+        "description": "Write a python program that implements Two Sum Problem. Implement an optimized algorithm to solve this intermediate problem.",
+        "difficulty": "Medium",
+        "language": "python",
+        "created_at": "2026-04-25 16:48:29",
+        "_id": "69eca3050e89ea723f4e6e0e"
+    },
+    {
+        "title": "python - String Reversal",
+        "description": "Write a python program that implements String Reversal. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-25 16:48:34",
+        "_id": "69eca30a0e89ea723f4e6e11"
+    },
+    {
+        "title": "python - Find Maximum Element",
+        "description": "Write a python program that implements Find Maximum Element. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-25 16:50:18",
+        "_id": "69eca3720e89ea723f4e6e14"
+    },
+    {
+        "title": "python - Vowel Counter",
+        "description": "Write a python program that implements Vowel Counter. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-25 16:50:40",
+        "_id": "69eca3880e89ea723f4e6e17"
+    },
+    {
+        "title": "python - Vowel Counter",
+        "description": "Write a python program that implements Vowel Counter. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-25 16:53:44",
+        "_id": "69eca44099374f72d38494cb"
+    },
+    {
+        "title": "python - Anagram Detector",
+        "description": "Write a python program that implements Anagram Detector. Implement an optimized algorithm to solve this intermediate problem.",
+        "difficulty": "Medium",
+        "language": "python",
+        "created_at": "2026-04-25 16:53:58",
+        "_id": "69eca44e99374f72d38494ce"
+    },
+    {
+        "title": "python - Dynamic Programming: Knapsack",
+        "description": "Write a python program that implements Dynamic Programming: Knapsack. Design a highly optimized, complex algorithm for this advanced problem.",
+        "difficulty": "Hard",
+        "language": "python",
+        "created_at": "2026-04-25 16:54:08",
+        "_id": "69eca45899374f72d38494d1"
+    },
+    {
+        "title": "python - Vowel Counter",
+        "description": "Write a python program that implements Vowel Counter. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-25 16:54:12",
+        "_id": "69eca45c99374f72d38494d4"
+    },
+    {
+        "title": "python - Even or Odd",
+        "description": "Write a python program that implements Even or Odd. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-25 16:54:20",
+        "_id": "69eca46499374f72d38494d7"
+    },
+    {
+        "title": "python - Sum of Array",
+        "description": "Write a python program that implements Sum of Array. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-25 16:57:22",
+        "_id": "69eca51a43bb020dd9dbdf53"
+    },
+    {
+        "title": "python - Even or Odd",
+        "description": "Write a python program that implements Even or Odd. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-25 16:59:00",
+        "_id": "69eca57c43bb020dd9dbdf56"
+    },
+    {
+        "title": "python - String Reversal",
+        "description": "Write a python program that implements String Reversal. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-25 17:06:07",
+        "_id": "69eca72743bb020dd9dbdf59"
+    },
+    {
+        "title": "python - String Reversal",
+        "description": "Write a python program that implements String Reversal. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-25 17:06:35",
+        "_id": "69eca74343bb020dd9dbdf5c"
+    },
+    {
+        "title": "python - String Reversal",
+        "description": "Write a python program that implements String Reversal. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-25 17:06:38",
+        "_id": "69eca74643bb020dd9dbdf5f"
+    },
+    {
+        "title": "python - Factorial Calculator",
+        "description": "Write a python program that implements Factorial Calculator. Implement an optimized algorithm to solve this intermediate problem.",
+        "difficulty": "Medium",
+        "language": "python",
+        "created_at": "2026-04-25 17:06:48",
+        "_id": "69eca75043bb020dd9dbdf62"
+    },
+    {
+        "title": "python - Even or Odd",
+        "description": "Write a python program that implements Even or Odd. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 11:10:30",
+        "_id": "69f2eb4e2a7556859cc1dd16"
+    },
+    {
+        "title": "python - Sum of Array",
+        "description": "Write a python program that implements Sum of Array. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 11:49:08",
+        "_id": "69f2f45c447ee07a3c93c506"
+    },
+    {
+        "title": "python - String Reversal",
+        "description": "Write a python program that implements String Reversal. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 11:49:17",
+        "_id": "69f2f465447ee07a3c93c509"
+    },
+    {
+        "title": "python - String Reversal",
+        "description": "Write a python program that implements String Reversal. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 11:49:33",
+        "_id": "69f2f476447ee07a3c93c50c"
+    },
+    {
+        "title": "python - Fibonacci Sequence",
+        "description": "Write a python program that implements Fibonacci Sequence. Implement an optimized algorithm to solve this intermediate problem.",
+        "difficulty": "Medium",
+        "language": "python",
+        "created_at": "2026-04-30 11:49:38",
+        "_id": "69f2f47a447ee07a3c93c50f"
+    },
+    {
+        "title": "python - A* Search Algorithm",
+        "description": "Write a python program that implements A* Search Algorithm. Design a highly optimized, complex algorithm for this advanced problem.",
+        "difficulty": "Hard",
+        "language": "python",
+        "created_at": "2026-04-30 11:49:43",
+        "_id": "69f2f47f447ee07a3c93c512"
+    },
+    {
+        "title": "python - Even or Odd",
+        "description": "Write a python program that implements Even or Odd. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 11:50:51",
+        "_id": "69f2f4c3447ee07a3c93c515"
+    },
+    {
+        "title": "python - Vowel Counter",
+        "description": "Write a python program that implements Vowel Counter. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 11:56:55",
+        "_id": "69f2f62f447ee07a3c93c519"
+    },
+    {
+        "title": "python - Vowel Counter",
+        "description": "Write a python program that implements Vowel Counter. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 11:57:02",
+        "_id": "69f2f636447ee07a3c93c51c"
+    },
+    {
+        "title": "python - Sum of Array",
+        "description": "Write a python program that implements Sum of Array. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 11:57:05",
+        "_id": "69f2f639447ee07a3c93c51f"
+    },
+    {
+        "title": "python - Even or Odd",
+        "description": "Write a python program that implements Even or Odd. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 11:57:10",
+        "_id": "69f2f63e447ee07a3c93c522"
+    },
+    {
+        "title": "python - String Reversal",
+        "description": "Write a python program that implements String Reversal. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 12:23:42",
+        "_id": "69f2fc76447ee07a3c93c526"
+    },
+    {
+        "title": "python - Even or Odd",
+        "description": "Write a python program that implements Even or Odd. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 12:23:46",
+        "_id": "69f2fc7a447ee07a3c93c529"
+    },
+    {
+        "title": "python - Even or Odd",
+        "description": "Write a python program that implements Even or Odd. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 12:28:24",
+        "_id": "69f2fd90447ee07a3c93c52c"
+    },
+    {
+        "title": "python - Vowel Counter",
+        "description": "Write a python program that implements Vowel Counter. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 12:33:57",
+        "_id": "69f2fedd447ee07a3c93c52f"
+    },
+    {
+        "title": "python - Dynamic Programming: Knapsack",
+        "description": "Write a python program that implements Dynamic Programming: Knapsack. Design a highly optimized, complex algorithm for this advanced problem.",
+        "difficulty": "Hard",
+        "language": "python",
+        "created_at": "2026-04-30 12:34:10",
+        "_id": "69f2feea447ee07a3c93c532"
+    },
+    {
+        "title": "python - Vowel Counter",
+        "description": "Write a python program that implements Vowel Counter. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 12:34:36",
+        "_id": "69f2ff04447ee07a3c93c535"
+    },
+    {
+        "title": "python - Sum of Array",
+        "description": "Write a python program that implements Sum of Array. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 12:34:55",
+        "_id": "69f2ff17447ee07a3c93c538"
+    },
+    {
+        "title": "python - String Reversal",
+        "description": "Write a python program that implements String Reversal. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 12:41:21",
+        "_id": "69f3009a447ee07a3c93c53b"
+    },
+    {
+        "title": "python - Vowel Counter",
+        "description": "Write a python program that implements Vowel Counter. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 12:41:29",
+        "_id": "69f300a2447ee07a3c93c53e"
+    },
+    {
+        "title": "python - String Reversal",
+        "description": "Write a python program that implements String Reversal. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 12:47:51",
+        "_id": "69f3021f447ee07a3c93c542"
+    },
+    {
+        "title": "python - Vowel Counter",
+        "description": "Write a python program that implements Vowel Counter. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 12:48:01",
+        "_id": "69f30229447ee07a3c93c545"
+    },
+    {
+        "title": "python - Sum of Array",
+        "description": "Write a python program that implements Sum of Array. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 12:48:16",
+        "_id": "69f30238447ee07a3c93c548"
+    },
+    {
+        "title": "python - Vowel Counter",
+        "description": "Write a python program that implements Vowel Counter. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 12:50:03",
+        "_id": "69f302a3447ee07a3c93c54b"
+    },
+    {
+        "title": "python - Sum of Array",
+        "description": "Write a python program that implements Sum of Array. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 12:50:09",
+        "_id": "69f302a9447ee07a3c93c54e"
+    },
+    {
+        "title": "python - Sum of Array",
+        "description": "Write a python program that implements Sum of Array. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 12:50:15",
+        "_id": "69f302af447ee07a3c93c551"
+    },
+    {
+        "title": "python - Even or Odd",
+        "description": "Write a python program that implements Even or Odd. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 12:50:19",
+        "_id": "69f302b3447ee07a3c93c554"
+    },
+    {
+        "title": "python - String Reversal",
+        "description": "Write a python program that implements String Reversal. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 12:58:07",
+        "_id": "69f30487f190d7b2bf86e143"
+    },
+    {
+        "title": "python - String Reversal",
+        "description": "Write a python program that implements String Reversal. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 12:58:11",
+        "_id": "69f3048bf190d7b2bf86e146"
+    },
+    {
+        "title": "python - Vowel Counter",
+        "description": "Write a python program that implements Vowel Counter. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 12:58:14",
+        "_id": "69f3048ef190d7b2bf86e149"
+    },
+    {
+        "title": "python - Sum of Array",
+        "description": "Write a python program that implements Sum of Array. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 12:58:17",
+        "_id": "69f30491f190d7b2bf86e14c"
+    },
+    {
+        "title": "python - String Reversal",
+        "description": "Write a python program that implements String Reversal. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 12:58:21",
+        "_id": "69f30495f190d7b2bf86e14f"
+    },
+    {
+        "title": "python - Even or Odd",
+        "description": "Write a python program that implements Even or Odd. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 12:58:24",
+        "_id": "69f30498f190d7b2bf86e152"
+    },
+    {
+        "title": "python - Sum of Array",
+        "description": "Write a python program that implements Sum of Array. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 12:58:26",
+        "_id": "69f3049af190d7b2bf86e155"
+    },
+    {
+        "title": "python - Vowel Counter",
+        "description": "Write a python program that implements Vowel Counter. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 12:58:29",
+        "_id": "69f3049df190d7b2bf86e158"
+    },
+    {
+        "title": "python - String Reversal",
+        "description": "Write a python program that implements String Reversal. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 12:58:33",
+        "_id": "69f304a1f190d7b2bf86e15b"
+    },
+    {
+        "title": "python - Vowel Counter",
+        "description": "Write a python program that implements Vowel Counter. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 12:58:37",
+        "_id": "69f304a5f190d7b2bf86e15e"
+    },
+    {
+        "title": "python - Vowel Counter",
+        "description": "Write a python program that implements Vowel Counter. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 12:58:41",
+        "_id": "69f304a9f190d7b2bf86e161"
+    },
+    {
+        "title": "python - Vowel Counter",
+        "description": "Write a python program that implements Vowel Counter. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 12:58:44",
+        "_id": "69f304acf190d7b2bf86e164"
+    },
+    {
+        "title": "python - Vowel Counter",
+        "description": "Write a python program that implements Vowel Counter. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 12:59:58",
+        "_id": "69f304f6f190d7b2bf86e167"
+    },
+    {
+        "title": "python - Vowel Counter",
+        "description": "Write a python program that implements Vowel Counter. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-04-30 13:00:07",
+        "_id": "69f304fff190d7b2bf86e16a"
+    },
+    {
+        "title": "python - Even or Odd",
+        "description": "Write a python program that implements Even or Odd. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 17:48:24",
+        "_id": "69f49a107baa7db2005e5f18"
+    },
+    {
+        "title": "python - String Reversal",
+        "description": "Write a python program that implements String Reversal. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 17:48:37",
+        "_id": "69f49a1e7baa7db2005e5f1b"
+    },
+    {
+        "title": "python - Sum of Array",
+        "description": "Write a python program that implements Sum of Array. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 17:48:52",
+        "_id": "69f49a2c7baa7db2005e5f1e"
+    },
+    {
+        "title": "python - Sum of Array",
+        "description": "Write a python program that implements Sum of Array. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 18:07:08",
+        "_id": "69f49e74ecc83ecbfb6d943e"
+    },
+    {
+        "title": "python - Even or Odd",
+        "description": "Write a python program that implements Even or Odd. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 18:08:36",
+        "_id": "69f49eccecc83ecbfb6d9442"
+    },
+    {
+        "title": "python - Even or Odd",
+        "description": "Write a python program that implements Even or Odd. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 18:09:39",
+        "_id": "69f49f0becc83ecbfb6d9445"
+    },
+    {
+        "title": "python - Vowel Counter",
+        "description": "Write a python program that implements Vowel Counter. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 18:23:00",
+        "_id": "69f4a22c1cd1d13efd8b094f"
+    },
+    {
+        "title": "python - Even or Odd",
+        "description": "Write a python program that implements Even or Odd. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 18:23:11",
+        "_id": "69f4a2371cd1d13efd8b0952"
+    },
+    {
+        "title": "python - Sum of Array",
+        "description": "Write a python program that implements Sum of Array. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 18:33:14",
+        "_id": "69f4a4923c5082bf34720621"
+    },
+    {
+        "title": "python - String Reversal",
+        "description": "Write a python program that implements String Reversal. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 18:33:18",
+        "_id": "69f4a4963c5082bf34720624"
+    },
+    {
+        "title": "python - Even or Odd",
+        "description": "Write a python program that implements Even or Odd. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 18:33:21",
+        "_id": "69f4a4993c5082bf34720627"
+    },
+    {
+        "title": "python - String Reversal",
+        "description": "Write a python program that implements String Reversal. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 18:39:56",
+        "_id": "69f4a62495eb7d462ede66e5"
+    },
+    {
+        "title": "python - Sum of Array",
+        "description": "Write a python program that implements Sum of Array. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 18:40:01",
+        "_id": "69f4a62995eb7d462ede66e8"
+    },
+    {
+        "title": "python - Vowel Counter",
+        "description": "Write a python program that implements Vowel Counter. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 18:40:05",
+        "_id": "69f4a62d95eb7d462ede66eb"
+    },
+    {
+        "title": "python - Vowel Counter",
+        "description": "Write a python program that implements Vowel Counter. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 18:40:06",
+        "_id": "69f4a62e95eb7d462ede66ee"
+    },
+    {
+        "title": "python - Even or Odd",
+        "description": "Write a python program that implements Even or Odd. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 18:40:08",
+        "_id": "69f4a63095eb7d462ede66f1"
+    },
+    {
+        "title": "python - Sum of Array",
+        "description": "Write a python program that implements Sum of Array. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 18:42:08",
+        "_id": "69f4a6a8111be76d96c5138c"
+    },
+    {
+        "title": "python - Vowel Counter",
+        "description": "Write a python program that implements Vowel Counter. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 18:42:13",
+        "_id": "69f4a6ad111be76d96c5138f"
+    },
+    {
+        "title": "python - Sum of Array",
+        "description": "Write a python program that implements Sum of Array. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 18:42:16",
+        "_id": "69f4a6b0111be76d96c51392"
+    },
+    {
+        "title": "python - Sum of Array",
+        "description": "Write a python program that implements Sum of Array. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 18:42:19",
+        "_id": "69f4a6b3111be76d96c51395"
+    },
+    {
+        "title": "python - Sum of Array",
+        "description": "Write a python program that implements Sum of Array. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 18:42:21",
+        "_id": "69f4a6b5111be76d96c51398"
+    },
+    {
+        "title": "python - Sum of Array",
+        "description": "Write a python program that implements Sum of Array. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 18:42:23",
+        "_id": "69f4a6b7111be76d96c5139b"
+    },
+    {
+        "title": "python - String Reversal",
+        "description": "Write a python program that implements String Reversal. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 18:42:24",
+        "_id": "69f4a6b8111be76d96c5139e"
+    },
+    {
+        "title": "python - Vowel Counter",
+        "description": "Write a python program that implements Vowel Counter. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 18:42:28",
+        "_id": "69f4a6bc111be76d96c513a1"
+    },
+    {
+        "title": "python - Even or Odd",
+        "description": "Write a python program that implements Even or Odd. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 18:42:31",
+        "_id": "69f4a6bf111be76d96c513a4"
+    },
+    {
+        "title": "python - Vowel Counter",
+        "description": "Write a python program that implements Vowel Counter. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 19:03:24",
+        "_id": "69f4aba4193d2afbd94b4526"
+    },
+    {
+        "title": "python - Even or Odd",
+        "description": "Write a python program that implements Even or Odd. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 19:03:30",
+        "_id": "69f4abaa193d2afbd94b4529"
+    },
+    {
+        "title": "python - String Reversal",
+        "description": "Write a python program that implements String Reversal. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 19:04:00",
+        "_id": "69f4abc8193d2afbd94b452d"
+    },
+    {
+        "title": "python - String Reversal",
+        "description": "Write a python program that implements String Reversal. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 19:04:09",
+        "_id": "69f4abd1193d2afbd94b4530"
+    },
+    {
+        "title": "python - Even or Odd",
+        "description": "Write a python program that implements Even or Odd. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 19:04:13",
+        "_id": "69f4abd5193d2afbd94b4533"
+    },
+    {
+        "title": "python - Sum of Array",
+        "description": "Write a python program that implements Sum of Array. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 19:04:32",
+        "_id": "69f4abe8193d2afbd94b4537"
+    },
+    {
+        "title": "python - String Reversal",
+        "description": "Write a python program that implements String Reversal. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 19:04:55",
+        "_id": "69f4abff193d2afbd94b453a"
+    },
+    {
+        "title": "python - Even or Odd",
+        "description": "Write a python program that implements Even or Odd. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 19:06:39",
+        "_id": "69f4ac67193d2afbd94b453d"
+    },
+    {
+        "title": "python - Vowel Counter",
+        "description": "Write a python program that implements Vowel Counter. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 19:07:01",
+        "_id": "69f4ac7d193d2afbd94b4541"
+    },
+    {
+        "title": "python - Vowel Counter",
+        "description": "Write a python program that implements Vowel Counter. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 19:10:34",
+        "_id": "69f4ad538f7102cf1c4c80d8"
+    },
+    {
+        "title": "python - Even or Odd",
+        "description": "Write a python program that implements Even or Odd. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 19:10:38",
+        "_id": "69f4ad568f7102cf1c4c80db"
+    },
+    {
+        "title": "python - Vowel Counter",
+        "description": "Write a python program that implements Vowel Counter. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 19:11:05",
+        "_id": "69f4ad718f7102cf1c4c80df"
+    },
+    {
+        "title": "python - Even or Odd",
+        "description": "Write a python program that implements Even or Odd. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 19:11:11",
+        "_id": "69f4ad778f7102cf1c4c80e2"
+    },
+    {
+        "title": "python - Even or Odd",
+        "description": "Write a python program that implements Even or Odd. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 19:11:30",
+        "_id": "69f4ad8a8f7102cf1c4c80e6"
+    },
+    {
+        "title": "python - Even or Odd",
+        "description": "Write a python program that implements Even or Odd. Write a simple program to solve this basic problem efficiently.",
+        "difficulty": "Easy",
+        "language": "python",
+        "created_at": "2026-05-01 19:11:49",
+        "_id": "69f4ad9d8f7102cf1c4c80e9"
+    }
+]

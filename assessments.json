@@ -1,0 +1,29 @@
+[
+    {
+        "user_id": "69ec4fa8ea13174405b8efff",
+        "language": "Python",
+        "difficulty": "Easy",
+        "score": 60.0,
+        "passed": true,
+        "timestamp": "2026-04-25 11:31:30",
+        "_id": "69ec58baa4a8b08e6599b4cd"
+    },
+    {
+        "user_id": "69ec4fa8ea13174405b8efff",
+        "language": "Python",
+        "difficulty": "Easy",
+        "score": 20.0,
+        "passed": false,
+        "timestamp": "2026-04-25 11:40:01",
+        "_id": "69ec5ab9ff0a1f53684cfa83"
+    },
+    {
+        "user_id": "69ec4fa8ea13174405b8efff",
+        "language": "Python",
+        "difficulty": "Easy",
+        "score": 60.0,
+        "passed": true,
+        "timestamp": "2026-04-25 16:44:05",
+        "_id": "69eca1fd0e89ea723f4e6e01"
+    }
+]

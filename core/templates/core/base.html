@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}HackerRank Clone{% endblock %}</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'core/css/style.css' %}?v=1.1">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    {% block extra_css %}{% endblock %}
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="{% url 'home' %}" class="nav-brand">
+            <i class="fa-solid fa-code text-gradient"></i>
+            <span>HackerRank<span class="text-gradient">Clone</span></span>
+        </a>
+        
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        
+        <div class="nav-links" id="navLinks">
+            <a href="{% url 'home' %}" class="nav-link"><i class="fa-solid fa-house"></i> Home</a>
+            <a href="{% url 'editor' %}" class="nav-link"><i class="fa-solid fa-laptop-code"></i> Practice</a>
+            <a href="{% url 'assessment_setup' %}" class="nav-link"><i class="fa-solid fa-clipboard-check"></i> Assessment</a>
+            
+            {% if request.session.is_admin %}
+                <a href="{% url 'admin_dashboard' %}" class="nav-link text-gradient"><i class="fa-solid fa-gear"></i> Question Generator</a>
+            {% endif %}
+            
+            {% if request.session.user_id %}
+                <a href="{% url 'history' %}" class="nav-link"><i class="fa-solid fa-clock-rotate-left"></i> History</a>
+                <a href="{% url 'profile' %}" class="nav-link"><i class="fa-solid fa-user"></i> Profile</a>
+                <a href="{% url 'logout' %}" class="btn btn-outline" style="padding: 0.4rem 1rem;">Logout</a>
+            {% else %}
+                <a href="{% url 'login' %}" class="btn btn-outline" style="padding: 0.4rem 1rem;">Sign In</a>
+                <a href="{% url 'signup' %}" class="btn btn-primary" style="padding: 0.4rem 1rem;">Sign Up</a>
+            {% endif %}
+        </div>
+    </nav>
+
+    <main class="container">
+        {% if messages %}
+            <div class="messages">
+                {% for message in messages %}
+                    <div class="alert {% if message.tags == 'error' %}alert-error{% else %}alert-success{% endif %} animate-fade-in">
+                        <i class="fa-solid {% if message.tags == 'error' %}fa-circle-exclamation{% else %}fa-circle-check{% endif %}"></i>
+                        {{ message }}
+                    </div>
+                {% endfor %}
+            </div>
+        {% endif %}
+
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <footer>
+        <p>&copy; 2026 HackerRank Clone. All rights reserved. Built with ⚡ for passionate coders.</p>
+    </footer>
+
+    <script>
+        const mobileBtn = document.getElementById('mobileMenuBtn');
+        const navLinks = document.getElementById('navLinks');
+        
+        if (mobileBtn) {
+            mobileBtn.addEventListener('click', () => {
+                navLinks.classList.toggle('active');
+            });
+        }
+    </script>
+    {% block extra_js %}{% endblock %}
+</body>
+</html>

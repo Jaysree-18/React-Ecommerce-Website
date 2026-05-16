@@ -1,0 +1,152 @@
+[
+    {
+        "user_id": "69ec4fa8ea13174405b8efff",
+        "question_id": "69eca75043bb020dd9dbdf62",
+        "question_title": "python - Factorial Calculator",
+        "language": "python",
+        "code": "import math\r\n\r\ntry:\r\n    num = int(input(\"Enter a number: \"))\r\n    if num < 0:\r\n        print(\"Factorial doesn't exist for negative numbers.\")\r\n    else:\r\n        print(f\"The factorial of {num} is {math.factorial(num)}\")\r\nexcept ValueError:\r\n    print(\"Please enter a valid integer.\")\r\n",
+        "status": "Failed",
+        "timestamp": "2026-04-25 17:07:53",
+        "_id": "69eca79143bb020dd9dbdf65"
+    },
+    {
+        "user_id": "69f2ee0b2a7556859cc1dd19",
+        "question_id": "69f2f4c3447ee07a3c93c515",
+        "question_title": "python - Even or Odd",
+        "language": "python",
+        "code": "num=int(input(\"enter...\"))\r\nif num%2==0:\r\n    print(\"even\")\r\nelse:\r\n    print(\"odd\")",
+        "status": "Failed",
+        "timestamp": "2026-04-30 11:55:53",
+        "_id": "69f2f5f1447ee07a3c93c518"
+    },
+    {
+        "user_id": "69ec4fa8ea13174405b8efff",
+        "question_id": "69f300a2447ee07a3c93c53e",
+        "question_title": "python - Vowel Counter",
+        "language": "python",
+        "code": "text = input(\"Enter a string: \").lower()\r\nvowel_count = sum(1 for char in text if char in \"aeiou\")\r\n\r\nprint(f\"Vowel count: {vowel_count}\")\r\n",
+        "status": "Failed",
+        "timestamp": "2026-04-30 12:42:47",
+        "_id": "69f300ef447ee07a3c93c541"
+    },
+    {
+        "user_id": "69f2fc5d447ee07a3c93c525",
+        "question_id": "69f49a2c7baa7db2005e5f1e",
+        "question_title": "python - Sum of Array",
+        "language": "python",
+        "code": "# Take input from user\r\nn = int(input(\"Enter number of elements: \"))\r\n\r\narr = []\r\n\r\n# Taking array elements\r\nfor i in range(n):\r\n    num = int(input(f\"Enter element {i+1}: \"))\r\n    arr.append(num)\r\n\r\n# Calculate sum\r\ntotal = sum(arr)\r\n\r\n# Print result\r\nprint(\"Sum of array:\", total)",
+        "status": "Failed",
+        "timestamp": "2026-05-01 17:50:15",
+        "_id": "69f49a7f7baa7db2005e5f21"
+    },
+    {
+        "user_id": "69f2fc5d447ee07a3c93c525",
+        "question_id": "69f49e74ecc83ecbfb6d943e",
+        "question_title": "python - Sum of Array",
+        "language": "python",
+        "code": "# Take input from user\r\nn = int(input(\"Enter number of elements: \"))\r\n\r\narr = []\r\n\r\n# Taking array elements\r\nfor i in range(n):\r\n    num = int(input(f\"Enter element {i+1}: \"))\r\n    arr.append(num)\r\n\r\n# Calculate sum\r\ntotal = sum(arr)\r\n\r\n# Print result\r\nprint(\"Sum of array:\", total)",
+        "status": "Failed",
+        "timestamp": "2026-05-01 18:08:16",
+        "_id": "69f49eb8ecc83ecbfb6d9441"
+    },
+    {
+        "user_id": "69f2fc5d447ee07a3c93c525",
+        "question_id": "69f49f0becc83ecbfb6d9445",
+        "question_title": "python - Even or Odd",
+        "language": "python",
+        "code": "num = int(input(\"Enter a number: \"))\r\nif num % 2 == 0:\r\n    print(\"Even number\")\r\nelse:\r\n    print(\"Odd number\")",
+        "status": "Failed",
+        "timestamp": "2026-05-01 18:11:46",
+        "_id": "69f49f8aecc83ecbfb6d9448"
+    },
+    {
+        "user_id": "69f2fc5d447ee07a3c93c525",
+        "question_id": "69f4a2371cd1d13efd8b0952",
+        "question_title": "python - Even or Odd",
+        "language": "python",
+        "code": "print(\"Enter a number:\")\r\nnum = int(input())\r\n\r\nif num % 2 == 0:\r\n    print(\"Even\")\r\nelse:\r\n    print(\"Odd\")",
+        "status": "Failed",
+        "timestamp": "2026-05-01 18:23:49",
+        "_id": "69f4a25d1cd1d13efd8b0955"
+    },
+    {
+        "user_id": "69f2fc5d447ee07a3c93c525",
+        "question_id": "69f4a4993c5082bf34720627",
+        "question_title": "python - Even or Odd",
+        "language": "python",
+        "code": "print(\"Enter a number:\")\r\nnum = int(input())\r\n\r\nif num % 2 == 0:\r\n    print(\"Even\")\r\nelse:\r\n    print(\"Odd\")",
+        "status": "Failed",
+        "timestamp": "2026-05-01 18:33:38",
+        "_id": "69f4a4aa3c5082bf3472062a"
+    },
+    {
+        "user_id": "69f2fc5d447ee07a3c93c525",
+        "question_id": "69f4a63095eb7d462ede66f1",
+        "question_title": "python - Even or Odd",
+        "language": "python",
+        "code": "print(\"Enter a number:\")\r\nnum = int(input())\r\n\r\nif num % 2 == 0:\r\n    print(\"Even\")\r\nelse:\r\n    print(\"Odd\")",
+        "status": "Failed",
+        "timestamp": "2026-05-01 18:41:08",
+        "_id": "69f4a66c95eb7d462ede66f4"
+    },
+    {
+        "user_id": "69f2fc5d447ee07a3c93c525",
+        "question_id": "69f4a6bf111be76d96c513a4",
+        "question_title": "python - Even or Odd",
+        "language": "python",
+        "code": "print(\"Enter a number:\")\r\nnum = int(input())\r\n\r\nif num % 2 == 0:\r\n    print(\"Even\")\r\nelse:\r\n    print(\"Odd\")",
+        "status": "Failed",
+        "timestamp": "2026-05-01 18:43:07",
+        "_id": "69f4a6e3111be76d96c513a7"
+    },
+    {
+        "user_id": "69f4ab92193d2afbd94b4525",
+        "question_id": "69f4abaa193d2afbd94b4529",
+        "question_title": "python - Even or Odd",
+        "language": "python",
+        "code": "print(\"Enter a number:\")\r\nnum = int(input())\r\n\r\nif num % 2 == 0:\r\n    print(\"Even\")\r\nelse:\r\n    print(\"Odd\")",
+        "status": "Passed",
+        "timestamp": "2026-05-01 19:03:58",
+        "_id": "69f4abc6193d2afbd94b452c"
+    },
+    {
+        "user_id": "69f4ab92193d2afbd94b4525",
+        "question_id": "69f4abd5193d2afbd94b4533",
+        "question_title": "python - Even or Odd",
+        "language": "python",
+        "code": "print(\"Enter a number:\")\r\nnum = int(input())\r\n\r\nif num % 2 == 0:\r\n    print(\"Even\")\r\nelse:\r\n    print(\"Odd\")",
+        "status": "Passed",
+        "timestamp": "2026-05-01 19:04:30",
+        "_id": "69f4abe6193d2afbd94b4536"
+    },
+    {
+        "user_id": "69f4ab92193d2afbd94b4525",
+        "question_id": "69f4ac67193d2afbd94b453d",
+        "question_title": "python - Even or Odd",
+        "language": "python",
+        "code": "print(\"Enter a number:\")\r\nnum = int(input())\r\n\r\nif num % 2 == 0:\r\n    print(\"Even\")\r\nelse:\r\n    print(\"Odd\")",
+        "status": "Passed",
+        "timestamp": "2026-05-01 19:06:59",
+        "_id": "69f4ac7b193d2afbd94b4540"
+    },
+    {
+        "user_id": "69f4ab92193d2afbd94b4525",
+        "question_id": "69f4ad568f7102cf1c4c80db",
+        "question_title": "python - Even or Odd",
+        "language": "python",
+        "code": "print(\"Enter a number:\")\r\nnum = int(input())\r\n\r\nif num % 2 == 0:\r\n    print(\"Even\")\r\nelse:\r\n    print(\"Odd\")",
+        "status": "Passed",
+        "timestamp": "2026-05-01 19:11:03",
+        "_id": "69f4ad6f8f7102cf1c4c80de"
+    },
+    {
+        "user_id": "69f4ab92193d2afbd94b4525",
+        "question_id": "69f4ad778f7102cf1c4c80e2",
+        "question_title": "python - Even or Odd",
+        "language": "python",
+        "code": "print(\"Enter a number:\")\r\nnum = int(input())\r\n\r\nif num % 2 == 0:\r\n    print(\"Even\")\r\nelse:\r\n    print(\"Odd\")",
+        "status": "Passed",
+        "timestamp": "2026-05-01 19:11:27",
+        "_id": "69f4ad878f7102cf1c4c80e5"
+    }
+]

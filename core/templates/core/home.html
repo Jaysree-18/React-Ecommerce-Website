@@ -1,0 +1,327 @@
+{% extends 'core/base.html' %}
+
+{% block title %}Welcome to HackerRank Clone{% endblock %}
+
+{% block content %}
+<style>
+    /* Custom styles for the landing page to match the screenshot */
+    .hero-section {
+        text-align: center;
+        padding: 6rem 1rem 4rem;
+    }
+    .hero-title {
+        font-size: 4.5rem;
+        font-weight: 800;
+        margin-bottom: 1rem;
+        background: linear-gradient(90deg, #3b82f6, #8b5cf6, #ec4899);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        line-height: 1.2;
+    }
+    .hero-subtitle {
+        font-size: 1.25rem;
+        color: var(--text-secondary);
+        max-width: 700px;
+        margin: 0 auto 2.5rem;
+        line-height: 1.6;
+    }
+    .hero-buttons {
+        display: flex;
+        gap: 1.5rem;
+        justify-content: center;
+        margin-bottom: 6rem;
+    }
+    .btn-hero-primary {
+        background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+        color: white;
+        padding: 0.8rem 2rem;
+        border-radius: 8px;
+        font-weight: 600;
+        font-size: 1.1rem;
+        border: none;
+        transition: transform 0.2s, box-shadow 0.2s;
+        box-shadow: 0 4px 15px rgba(59, 130, 246, 0.4);
+    }
+    .btn-hero-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(59, 130, 246, 0.6);
+        color: white;
+    }
+    .btn-hero-secondary {
+        background: transparent;
+        color: white;
+        padding: 0.8rem 2rem;
+        border-radius: 8px;
+        font-weight: 600;
+        font-size: 1.1rem;
+        border: 1px solid #38bdf8;
+        transition: background 0.2s;
+    }
+    .btn-hero-secondary:hover {
+        background: rgba(56, 189, 248, 0.1);
+        color: white;
+    }
+
+    .stats-section {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 2rem;
+        margin-bottom: 6rem;
+    }
+    .stat-card {
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+        border-radius: 12px;
+        padding: 2.5rem 1rem;
+        text-align: center;
+        transition: transform 0.2s;
+    }
+    .stat-card:hover {
+        transform: translateY(-5px);
+        border-color: rgba(255, 255, 255, 0.1);
+    }
+    .stat-number {
+        font-size: 2.5rem;
+        font-weight: 800;
+        margin-bottom: 0.5rem;
+    }
+    .stat-label {
+        color: var(--text-secondary);
+        font-size: 0.875rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+    .stat-blue { color: #38bdf8; }
+    .stat-purple { color: #e879f9; }
+    .stat-pink { color: #f472b6; }
+    .stat-green { color: #4ade80; }
+
+    .section-title {
+        font-size: 2.5rem;
+        font-weight: 800;
+        color: #38bdf8;
+        margin-bottom: 0.5rem;
+    }
+    .section-subtitle {
+        color: var(--text-secondary);
+        margin-bottom: 3rem;
+        font-size: 1.1rem;
+    }
+
+    .difficulty-buttons {
+        display: flex;
+        gap: 1rem;
+        justify-content: flex-start;
+        margin-bottom: 6rem;
+    }
+    .btn-diff {
+        background: transparent;
+        border: 1px solid #38bdf8;
+        color: white;
+        padding: 0.6rem 2rem;
+        border-radius: 8px;
+        font-weight: 600;
+        transition: all 0.2s;
+    }
+    .btn-diff.active {
+        background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+        border: none;
+    }
+
+    .features-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1.5rem;
+        margin-bottom: 6rem;
+    }
+    .feature-card {
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+        border-radius: 12px;
+        padding: 2rem 1.5rem;
+    }
+    .feature-icon {
+        font-size: 2rem;
+        margin-bottom: 1.5rem;
+    }
+    .feature-title {
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: #38bdf8;
+        margin-bottom: 0.75rem;
+    }
+    .feature-desc {
+        color: var(--text-secondary);
+        font-size: 0.95rem;
+        line-height: 1.5;
+    }
+
+    .leaderboard-preview {
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+        border-radius: 12px;
+        padding: 0 2rem;
+        margin-bottom: 6rem;
+    }
+    .lb-row {
+        display: grid;
+        grid-template-columns: 80px 1fr 1fr 1fr;
+        align-items: center;
+        padding: 1.5rem 0;
+        border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+    .lb-row:last-child {
+        border-bottom: none;
+    }
+    .lb-rank {
+        width: 35px;
+        height: 35px;
+        border-radius: 50%;
+        background: #3b82f6;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+    }
+    .lb-rank.purple { background: #8b5cf6; }
+    .lb-stars { color: #fbbf24; }
+
+    .cta-section {
+        text-align: center;
+        padding: 4rem 0 6rem;
+    }
+    .cta-title {
+        font-size: 3rem;
+        font-weight: 800;
+        color: #3b82f6;
+        margin-bottom: 1rem;
+    }
+    
+    /* Footer override to match screenshot */
+    footer {
+        border-top: 1px solid rgba(255,255,255,0.05);
+        padding-top: 2rem;
+    }
+    .footer-links {
+        display: flex;
+        gap: 1.5rem;
+        justify-content: center;
+        margin-top: 1rem;
+    }
+    .footer-links a {
+        color: #38bdf8;
+        text-decoration: none;
+    }
+    /* Responsive CSS */
+    @media (max-width: 900px) {
+        .stats-section { grid-template-columns: repeat(2, 1fr); }
+        .features-grid { grid-template-columns: repeat(2, 1fr); }
+        .hero-title { font-size: 3rem; }
+    }
+    @media (max-width: 600px) {
+        .stats-section { grid-template-columns: 1fr; }
+        .features-grid { grid-template-columns: 1fr; }
+        .difficulty-buttons { flex-direction: column; gap: 0.5rem; }
+        .lb-row { grid-template-columns: 50px 1fr 1fr; }
+        .lb-row > div:last-child { display: none; } /* Hide rating on mobile */
+    }
+</style>
+
+<div class="animate-fade-in" style="max-width: 1200px; margin: 0 auto; padding: 0 1.5rem;">
+    <!-- Hero Section -->
+    <div class="hero-section">
+        <h1 class="hero-title">Compete, Code &<br>Conquer</h1>
+        <p class="hero-subtitle">
+            Master coding challenges, compete with developers worldwide, and climb the leaderboard.<br>
+            Level up your programming skills with our futuristic platform.
+        </p>
+        <div class="hero-buttons">
+            <a href="{% url 'editor' %}" class="btn-hero-primary">Start Coding</a>
+            <a href="{% url 'editor' %}" class="btn-hero-secondary">View Challenges</a>
+        </div>
+    </div>
+
+    <!-- Stats Section -->
+    <div class="stats-section">
+        <div class="stat-card">
+            <div class="stat-number stat-blue">1000+</div>
+            <div class="stat-label">CHALLENGES</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number stat-purple">50K+</div>
+            <div class="stat-label">ACTIVE USERS</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number stat-pink">5M+</div>
+            <div class="stat-label">SUBMISSIONS</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number stat-green">98%</div>
+            <div class="stat-label">SUCCESS RATE</div>
+        </div>
+    </div>
+
+    <!-- Featured Challenges -->
+    <div style="margin-bottom: 6rem;">
+        <h2 class="section-title">Featured Challenges</h2>
+        <p class="section-subtitle">Choose your difficulty and start solving</p>
+        
+        <div class="difficulty-buttons">
+            <a href="{% url 'editor' %}" class="btn-diff active" style="text-decoration: none;">Easy</a>
+            <a href="{% url 'editor' %}" class="btn-diff" style="text-decoration: none;">Medium</a>
+            <a href="{% url 'editor' %}" class="btn-diff" style="text-decoration: none;">Hard</a>
+        </div>
+    </div>
+
+    <!-- Why HackerRank Clone -->
+    <div>
+        <h2 class="section-title" style="margin-bottom: 2rem;">Why HackerRank Clone?</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <div class="feature-title">Lightning Fast</div>
+                <div class="feature-desc">Instant code execution with real-time feedback on your submissions.</div>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎯</div>
+                <div class="feature-title">Precise Feedback</div>
+                <div class="feature-desc">Get detailed error messages and hints to improve your coding skills.</div>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🏆</div>
+                <div class="feature-title">Global Leaderboard</div>
+                <div class="feature-desc">Compete with thousands of developers and claim your spot on the leaderboard.</div>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📊</div>
+                <div class="feature-title">Track Progress</div>
+                <div class="feature-desc">Monitor your performance with detailed statistics and achievements.</div>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🌍</div>
+                <div class="feature-title">Multiple Languages</div>
+                <div class="feature-desc">Code in Python, JavaScript, Java, C++, and more.</div>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🔒</div>
+                <div class="feature-title">Secure & Fair</div>
+                <div class="feature-desc">Fair judgment system with anti-cheating measures in place.</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Removed Leaderboard as requested -->
+
+    <!-- Footer CTA -->
+    <div class="cta-section">
+        <h2 class="cta-title">Ready to Join?</h2>
+        <p style="color: var(--text-secondary); font-size: 1.1rem; margin-bottom: 2.5rem;">
+            Create your account and start your coding journey today
+        </p>
+        <div class="hero-buttons" style="margin-bottom: 0;">
+            <a href="{% url 'signup' %}" class="btn-hero-primary">Sign Up Now</a>
+        </div>
+    </div>
+
+</div>
+{% endblock %}

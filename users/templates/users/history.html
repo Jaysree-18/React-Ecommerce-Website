@@ -1,0 +1,105 @@
+{% extends 'core/base.html' %}
+
+{% block title %}My History{% endblock %}
+
+{% block content %}
+<div class="animate-fade-in" style="max-width: 1000px; margin: 0 auto;">
+    
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+        <h1><i class="fa-solid fa-clock-rotate-left text-gradient"></i> My History</h1>
+    </div>
+
+    <!-- Practice Submissions -->
+    <div class="card glass-panel" style="margin-bottom: 2rem;">
+        <h3 style="margin-bottom: 1.5rem; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">
+            <i class="fa-solid fa-laptop-code"></i> Practice Submissions
+        </h3>
+        
+        {% if submissions %}
+            <div style="overflow-x: auto;">
+                <table style="width: 100%; border-collapse: collapse; text-align: left;">
+                    <thead>
+                        <tr style="border-bottom: 1px solid var(--border-color); color: var(--text-secondary);">
+                            <th style="padding: 1rem 0.5rem;">Question</th>
+                            <th style="padding: 1rem 0.5rem;">Language</th>
+                            <th style="padding: 1rem 0.5rem;">Status</th>
+                            <th style="padding: 1rem 0.5rem;">Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for sub in submissions %}
+                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                            <td style="padding: 1rem 0.5rem; font-weight: 500;">{{ sub.question_title }}</td>
+                            <td style="padding: 1rem 0.5rem;">
+                                <span style="background: rgba(255,255,255,0.1); padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.875rem;">
+                                    {{ sub.language }}
+                                </span>
+                            </td>
+                            <td style="padding: 1rem 0.5rem;">
+                                {% if sub.status == 'Passed' %}
+                                    <span style="color: var(--success);"><i class="fa-solid fa-check"></i> Passed</span>
+                                {% else %}
+                                    <span style="color: var(--danger);"><i class="fa-solid fa-xmark"></i> Failed</span>
+                                {% endif %}
+                            </td>
+                            <td style="padding: 1rem 0.5rem; color: var(--text-secondary); font-size: 0.875rem;">{{ sub.timestamp }}</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        {% else %}
+            <p style="color: var(--text-secondary); text-align: center; padding: 2rem 0;">No practice submissions yet. Time to start coding!</p>
+        {% endif %}
+    </div>
+
+    <!-- Assessments -->
+    <div class="card glass-panel">
+        <h3 style="margin-bottom: 1.5rem; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">
+            <i class="fa-solid fa-clipboard-check"></i> Assessment Results
+        </h3>
+        
+        {% if assessments %}
+            <div style="overflow-x: auto;">
+                <table style="width: 100%; border-collapse: collapse; text-align: left;">
+                    <thead>
+                        <tr style="border-bottom: 1px solid var(--border-color); color: var(--text-secondary);">
+                            <th style="padding: 1rem 0.5rem;">Language</th>
+                            <th style="padding: 1rem 0.5rem;">Difficulty</th>
+                            <th style="padding: 1rem 0.5rem;">Score</th>
+                            <th style="padding: 1rem 0.5rem;">Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for a in assessments %}
+                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                            <td style="padding: 1rem 0.5rem;">
+                                <span style="background: rgba(255,255,255,0.1); padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.875rem;">
+                                    {{ a.language }}
+                                </span>
+                            </td>
+                            <td style="padding: 1rem 0.5rem;">{{ a.difficulty }}</td>
+                            <td style="padding: 1rem 0.5rem;">
+                                {% if a.passed %}
+                                    <strong style="color: var(--success);">
+                                        {% if a.total %}{{ a.score }}/{{ a.total }} ({{ a.percentage|floatformat:1 }}%){% else %}{{ a.score|floatformat:1 }}%{% endif %} - Pass
+                                    </strong>
+                                {% else %}
+                                    <strong style="color: var(--danger);">
+                                        {% if a.total %}{{ a.score }}/{{ a.total }} ({{ a.percentage|floatformat:1 }}%){% else %}{{ a.score|floatformat:1 }}%{% endif %} - Fail
+                                    </strong>
+                                {% endif %}
+                            </td>
+                            <td style="padding: 1rem 0.5rem; color: var(--text-secondary); font-size: 0.875rem;">{{ a.timestamp }}</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        {% else %}
+            <p style="color: var(--text-secondary); text-align: center; padding: 2rem 0;">No assessments taken yet. Challenge yourself today!</p>
+        {% endif %}
+    </div>
+
+</div>
+{% endblock %}
